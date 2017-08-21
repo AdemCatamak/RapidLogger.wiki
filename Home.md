@@ -19,4 +19,4 @@ This project (package) does not contains more features than Log4Net or any other
 * You can append your own logger class also.
 * If you want to use logger with DI (any IoC Container), package contains neccessary *Interfaces* for you.
 
-"[Usage](https://bitbucket.org/ademcatamak/rapidlogger/wiki/Usage)" page contains example and code snippet. You can check it.
+"[Usage](https://github.com/AdemCatamak/RapidLogger/wiki/Usage)" page contains example and code snippet. You can check it.

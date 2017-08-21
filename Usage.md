@@ -19,18 +19,16 @@ You have to check one thing and then you can use logger directly. log4net/nlog.c
 
 Whereever your code, you can use this.
 
-`
+```
 LoggerMaestro rapidLogger = new LoggerMaestro();
 rapidLogger.AddLogger("Console Logger Key",new ConsoleLogger());
 rapidLogger.Debug("Some Info");
-`
+```
 
 All logging operations are listed below : 
 
 
 ```
-#!cs
-
 LoggerMaestro rapidLogger = new LoggerMaestro();
 
 rapidLogger.Debug("Some Info");
@@ -45,8 +43,6 @@ Besides you can use this logger class with IoC container like:
 * AutoFac
 
 ```
-#!cs
-
 LoggerMaestro rapidLogger = new LoggerMaestro();
 rapidLogger.AddLogger("Console Logger Key",new ConsoleLogger());
 

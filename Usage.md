@@ -15,7 +15,7 @@ I presume you do not change anything and I give example on that version.
 
 You have to check one thing and then you can use logger directly. log4net/nlog.config file properties be like that => "Build Action" = "Content" and "Copy to Output Directory" = "Copy Always | Copy If Newer".
 
-![Logger.PNG](https://bitbucket.org/repo/9p5XXa7/images/2504963589-Logger.PNG)
+![Logger.PNG]()
 
 Whereever your code, you can use this.
 

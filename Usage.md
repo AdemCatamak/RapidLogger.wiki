@@ -5,8 +5,6 @@ Project has own config file and other requirements, so you do not have to change
 * On the other hand, if you want, you can change "log4net.config" or "nlog.config" file. Moreover, if you have own custom config file, you can use it.
  
 
-**Note:** Do not forget copying .config file
-
 **Note:** ConfigFilePath can be both relative or absolute
 
 ## Usage Example
@@ -14,6 +12,7 @@ Project has own config file and other requirements, so you do not have to change
 I presume you do not change anything and I give example on that version.
 
 You have to check one thing and then you can use logger directly. log4net/nlog.config file properties be like that => "Build Action" = "Content" and "Copy to Output Directory" = "Copy Always | Copy If Newer".
+(This properties are modified automatically during nuget package installation)
 
 Whereever your code, you can use this.
 

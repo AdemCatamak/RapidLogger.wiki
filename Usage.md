@@ -1,4 +1,6 @@
-When package is installed with adapter,  log4net.config file (RapidLogger.Log4NetAdapter) or nlog.config file (RapidLogger.NLogAdapter) are added in project.
+When package is installed with adapter,  log4net.config file (RapidLogger.Log4NetAdapter) or nlog.config file 
+
+(RapidLogger.NLogAdapter) are added in project.
 
 Project has own config file and other requirements, so you do not have to change anything.
 
@@ -12,6 +14,7 @@ Project has own config file and other requirements, so you do not have to change
 I presume you do not change anything and I give example on that version.
 
 You have to check one thing and then you can use logger directly. log4net/nlog.config file properties be like that => "Build Action" = "Content" and "Copy to Output Directory" = "Copy Always | Copy If Newer".
+
 (This properties are modified automatically during nuget package installation)
 
 Whereever your code, you can use this.
